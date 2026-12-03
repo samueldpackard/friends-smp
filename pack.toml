@@ -1,0 +1,13 @@
+name = "Friends SMP"
+author = "Samuel Packard"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "593a670dfe8509faa499bf7457602aa0ec0703ea182c6603f292eb569fd7abd8"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
